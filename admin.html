@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin panel | Tara Medicals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="admin">
+ <p><a href="index.html">&larr; Back to website</a></p>
+ <h1>Admin panel</h1>
+ <p>Edit below, click <b>Download data.json</b>, then upload that file to the GitHub repository (replace the old one). The website changes only after the upload. Your unsaved draft stays in this browser.</p>
+ <h2>Stock</h2>
+ <form id="addForm" class="add-row"><input id="name" placeholder="Medicine name" required aria-label="Medicine name"><input id="category" placeholder="Category" aria-label="Category"><select id="status" aria-label="Status"><option>In stock</option><option>Low stock</option><option>Out of stock</option></select><button>Add</button></form>
+ <div class="table-wrap"><table class="stock-table"><thead><tr><th>Medicine</th><th>Category</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+ <h2>Licence &amp; pharmacy details</h2>
+ <form id="detailsForm"></form>
+ <div class="admin-actions"><button id="download">Download data.json</button><button id="discard" class="remove">Discard draft</button></div>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
